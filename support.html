@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthID — Support</title>
+  <meta name="description" content="HealthID support center. Contact us, find answers, manage your account.">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 24px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      font-size: 16px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .tagline {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e5e5e5;
+    }
+    h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-top: 22px;
+      margin-bottom: 6px;
+    }
+    .contact-card {
+      display: block;
+      padding: 20px 24px;
+      background: #f0f7ff;
+      border: 1px solid #cce0ff;
+      border-radius: 14px;
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 18px;
+      margin: 16px 0;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .contact-card:hover { background: #e0efff; }
+    .contact-secondary {
+      color: #555;
+      font-weight: 500;
+      font-size: 14px;
+      margin-top: 6px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      gap: 8px;
+      background: #f5f5f7;
+      padding: 4px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+    }
+    .lang-toggle a {
+      padding: 6px 14px;
+      border-radius: 7px;
+      color: #555;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .lang-toggle a.active { background: #fff; color: #0066cc; }
+    p { margin: 10px 0; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #e5e5e5;
+      font-size: 13px;
+      color: #888;
+      text-align: center;
+    }
+    .footer a { color: #888; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0a0a0a; color: #e5e5e5; }
+      h2 { border-color: #2a2a2a; }
+      .tagline { color: #999; }
+      .contact-card { background: #0a1f3a; border-color: #1e3a5f; color: #4d96ff; }
+      .contact-card:hover { background: #122a4a; }
+      .contact-secondary { color: #999; }
+      .lang-toggle { background: #1a1a1a; }
+      .lang-toggle a { color: #999; }
+      .lang-toggle a.active { background: #2a2a2a; color: #4d96ff; }
+      .footer { border-color: #2a2a2a; color: #888; }
+      a { color: #4d96ff; }
+    }
+    @media (max-width: 600px) {
+      body { padding: 16px; margin: 16px auto; }
+      h1 { font-size: 26px; }
+      h2 { font-size: 19px; }
+      .contact-card { padding: 16px 20px; font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>HealthID Support</h1>
+<p class="tagline">We're here to help.</p>
+
+<a class="contact-card" href="mailto:hello@healthidapp.com">
+  📧 hello@healthidapp.com
+  <div class="contact-secondary">We reply within 24 hours, Mon–Fri</div>
+</a>
+
+<h2>Common Questions</h2>
+
+<h3>How do I delete my account?</h3>
+<p>Open HealthID → <strong>Settings</strong> → scroll down to <strong>Delete Account</strong>. This permanently removes all your data from our servers (Supabase) and ends all household group memberships. Locally stored health data is removed when you uninstall the app.</p>
+
+<h3>How do I export my data?</h3>
+<p>Settings → <strong>Export My Data</strong>. Your data is downloaded as a JSON file containing your meals, weight history, journal entries, and profile information.</p>
+
+<h3>How do I cancel my subscription?</h3>
+<p>Subscriptions are managed through your Apple ID, not through HealthID directly. Open <strong>iPhone Settings → tap your name → Subscriptions → HealthID</strong> and tap "Cancel Subscription". You'll keep access until the end of the current billing period.</p>
+
+<h3>How do I restore a previous purchase?</h3>
+<p>Open HealthID → <strong>Settings → Subscription</strong> → <strong>Restore Purchases</strong>. This re-validates your purchases with Apple and reactivates your subscription tier.</p>
+
+<h3>Why doesn't my Apple Health data appear?</h3>
+<p>HealthID needs explicit permission to read from Apple Health. Open <strong>iPhone Settings → Privacy &amp; Security → Health → HealthID</strong> and enable all the categories you want synced. Then in HealthID, pull down to refresh on the home screen.</p>
+
+<h3>How do I get workouts from Strava, Garmin, or adidas Running into HealthID?</h3>
+<p>HealthID does not integrate directly with these services. Instead, those apps need to write to Apple Health, and HealthID reads from Apple Health. In each app:</p>
+<ul>
+  <li><strong>Strava:</strong> Profile → Settings → Applications → Health → Connect</li>
+  <li><strong>Garmin Connect:</strong> More → Settings → Connected Apps → Apple Health → enable categories</li>
+  <li><strong>adidas Running:</strong> Profile → Settings → Apps &amp; Services → Apple Health</li>
+</ul>
+<p>Once enabled, your workouts will automatically appear in HealthID's daily activity card.</p>
+
+<h3>Is my health data private?</h3>
+<p>Yes. HealthID was built privacy-first:</p>
+<ul>
+  <li>Health data is stored locally on your device, NOT on our servers</li>
+  <li>Apple HealthKit access is read-only — we never write</li>
+  <li>Zero ads, zero tracking SDKs, zero data sales</li>
+  <li>EU servers (Frankfurt, Germany) for account data</li>
+  <li>Full GDPR compliance</li>
+</ul>
+<p>Read the full <a href="./privacy.html">Privacy Policy</a> for details.</p>
+
+<h3>I found a bug. How do I report it?</h3>
+<p>Email <a href="mailto:hello@healthidapp.com">hello@healthidapp.com</a> with:</p>
+<ul>
+  <li>What you were doing when the bug happened</li>
+  <li>Which iPhone model + iOS version</li>
+  <li>A screenshot if possible</li>
+</ul>
+
+<h3>I have a feature request</h3>
+<p>We love hearing what you want. Email <a href="mailto:hello@healthidapp.com">hello@healthidapp.com</a> with your idea. We read every message.</p>
+
+<h3>I want to talk about my data subject rights (GDPR)</h3>
+<p>For all data protection questions, including access, rectification, deletion, or any GDPR-related rights, contact our privacy address: <a href="mailto:privacy@healthidapp.com">privacy@healthidapp.com</a></p>
+<p>We respond within the legally required 30-day window.</p>
+
+<h2>Hilfe auf Deutsch</h2>
+
+<h3>Wie lösche ich mein Konto?</h3>
+<p>HealthID öffnen → <strong>Einstellungen</strong> → nach unten scrollen zu <strong>Konto löschen</strong>. Dies entfernt alle deine Daten unwiderruflich von unseren Servern (Supabase) und beendet alle Mitgliedschaften in Haushaltsgruppen.</p>
+
+<h3>Wie exportiere ich meine Daten?</h3>
+<p>Einstellungen → <strong>Meine Daten exportieren</strong>. Deine Daten werden als JSON-Datei heruntergeladen, mit deinen Mahlzeiten, Gewichtsverlauf, Journaleinträgen und Profilinformationen.</p>
+
+<h3>Wie kündige ich mein Abonnement?</h3>
+<p>Abonnements werden über deine Apple ID verwaltet, nicht direkt in HealthID. Öffne <strong>iPhone Einstellungen → tippe auf deinen Namen → Abonnements → HealthID</strong> und tippe auf "Abonnement kündigen". Du behältst Zugriff bis zum Ende der aktuellen Abrechnungsperiode.</p>
+
+<h3>Sind meine Gesundheitsdaten privat?</h3>
+<p>Ja. HealthID wurde von Grund auf datenschutzbewusst entwickelt:</p>
+<ul>
+  <li>Gesundheitsdaten werden lokal auf deinem Gerät gespeichert, NICHT auf unseren Servern</li>
+  <li>Apple HealthKit-Zugriff ist nur lesend — wir schreiben nie</li>
+  <li>Null Werbung, null Tracking-SDKs, kein Datenverkauf</li>
+  <li>EU-Server (Frankfurt) für Kontodaten</li>
+  <li>Volle DSGVO-Konformität</li>
+</ul>
+
+<h3>Bug melden oder Feature-Wunsch</h3>
+<p>Schreib uns an <a href="mailto:hello@healthidapp.com">hello@healthidapp.com</a> — wir lesen jede Nachricht.</p>
+
+<div class="footer">
+  HealthID Labs — Elyesa Ege Sahinbas, Berlin, Germany<br>
+  <a href="./privacy.html">Privacy Policy</a> · <a href="./">Home</a><br>
+  © 2026 HealthID
+</div>
+
+</body>
+</html>
